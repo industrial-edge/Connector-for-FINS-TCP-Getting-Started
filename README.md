@@ -1,14 +1,25 @@
-# Writing good how-to or tutorial
+# FINS TCP application example
 
-Before you start writing, read the following materials how to write good documentation (including how-tos).
+This example provides a getting started guide, which shows how to use the Industrial edge app FINS TCP Connector.
 
-* [Google Developer style guide](https://developers.google.com/style)
-* [Technical writing Courses](https://developers.google.com/tech-writing)
-* [Microsoft Writing Style Guide](https://docs.microsoft.com/cs-cz/style-guide/welcome/)
+- [FINS TCP application example](#fins-tcp-application-example)
+  - [Description](#description)
+    - [Overview](#overview)
+    - [General task](#general-task)
+  - [Requirements](#requirements)
+    - [Prerequisites](#prerequisites)
+    - [Used components](#used-components)
+    - [PLC project](#plc-project)
+  - [Configuration](#configuration)
+  - [Usage](#usage)
+  - [Documentation](#documentation)
+  - [Contribution](#contribution)
+  - [Licence and Legal Information](#licence-and-legal-information)
+## Description
 
-Then decide: Are you writing a tutorial or a how-to guide?
+### Overview
 
-[Divio](https://documentation.divio.com/) explains the difference  (Note that this applies for software documentation for application developers)
+This tutorial shows how to use the Industrial Edge applications FINS TCP Connector to establish a connection between an Industrial Edge Device (IED) and a 3rd party PLC that supports **FINS/TCP**. These PLC variants are supported:
 
 * Tutorials are lessons that take the reader by the hand through a series of steps to complete a project of some kind. They are what your project needs in order to show a beginner that they can achieve something with it. https://documentation.divio.com/tutorials/
 * How-to guides take the reader through the steps required to solve a real-world problem
