@@ -79,5 +79,16 @@ You can find further information about the following steps in the [Configuration
 - [Configure Databus](/docs/Installation.md#configure-databus)
 - [Configure Fins TCP via Common Configurator](/docs/Installation.md#configure-Fins-tcp-via-common-configurator)
 
+## Usage
+
+As soon as the FINS TCP Connector is configured, data can be transfered.
+
+You can find further information about how to handle the data via the Flow Creator in the [Usage](/docs/Usage.md) documentation:
+
+* [Read metadata](/docs/Usage.md#read-metadata)
+* [Write data](/docs/Usage.md#write-data)
+* [Read data](/docs/Usage.md#read-data)
+* [Use IIH essentials](/docs/Usage.md#use-IIH-essentials)
+
 
 
