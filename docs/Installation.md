@@ -1,4 +1,4 @@
-# Installation
+# Configuration
 
 - [Installation](#installation)
   - [Build application](#build-application)
