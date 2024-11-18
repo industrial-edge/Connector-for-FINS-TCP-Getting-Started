@@ -55,13 +55,13 @@ Here we configure a connection to a OMRON CJ2H PLC using the FINS TCP Connector.
 
 ### Used components
 
-- Industrial Edge Management (IEM) V1.16.11
-- Industrial Edge Device (OS) V2.1.0-22
-  - Databus V3.0.0
-  - Common Configurator V1.11.1-0
+- Industrial Edge Management (IEMV) V2.4.0-11
+- Industrial Edge Device (OS) V2.3.0-13
+  - Databus V3.0.1
+  - Common Configurator V2.0.1
   - Registry Service V1.11.0-2
-  - Ethernet IP Connector V3.0.2-1
+  - FINS TCP Connector V1.0.0-0
   - Flow Creator V1.17.1-1
-  - IIH Essentials V1.11.0
-- PLC: Allen-Bradley CompactLogix
-- Studio 5000 Logix Designer V32.00
+  - IIH Essentials V2.0.1
+- PLC: Omron CJ2H
+- CX Programmer
