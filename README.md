@@ -72,5 +72,12 @@ The used PLC project *Test.ACD* can be found in the [src folder](/src/).
 
 ## Configuration
 
+You can find further information about the following steps in the [Configuration](/docs/Installation.md) documentation:
+
+- [Overview](/docs/Installation.md#overview)
+- [Install Fins TCP Connector](/docs/Installation.md#install-fins-tcp-connector)
+- [Configure Databus](/docs/Installation.md#configure-databus)
+- [Configure Fins TCP via Common Configurator](/docs/Installation.md#configure-Fins-tcp-via-common-configurator)
+
 
 
