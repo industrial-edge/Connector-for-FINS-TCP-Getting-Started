@@ -65,3 +65,12 @@ Here we configure a connection to a OMRON CJ2H PLC using the FINS TCP Connector.
   - IIH Essentials V2.0.1
 - PLC: Omron CJ2H
 - CX Programmer
+
+### PLC project
+
+The used PLC project *Test.ACD* can be found in the [src folder](/src/).
+
+## Configuration
+
+
+
