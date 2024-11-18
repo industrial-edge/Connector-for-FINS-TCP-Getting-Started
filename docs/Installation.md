@@ -62,38 +62,46 @@ With the Common Configurator, you can configure several connectors and publish t
 - in the Common Configurator settings under the tab 'Data Subscriber settings' enter the databus user name and password ('edge'/'edge')
 - Save the settings
 
-![IIH_Settings](/docs/graphics/Ccdatabus.PNG)
+ ![IIH_Settings](/docs/graphics/Ccdatabus.PNG)
 
 As soon as the Fins TCP Connector is installed and started on the same IED as the Common Configurator, the connector is visible within the configurator. In this example we want to configure an FINS/TCP connection to a omron CJ2H PLC. To configure the Fins TCP Connector, proceed as following:
 
 - go to the tab 'Get data' and select tab 'Connector Configuration'
 - select the Fins TCP Connector
 
- ![Cchome](/docs/graphics/Cchome.PNG) 
+  ![Cchome](/docs/graphics/Cchome.PNG) 
 
 - switch to tab 'Tags'
 - choose 'Add data source'
   
-![Ccdatasources](/docs/graphics/Ccdatasources.PNG)
+ ![Ccdatasources](/docs/graphics/Ccdatasources.PNG)
 
 - configure the PLC accordingly and save
 
-![Source](/docs/graphics/CCadddatasource.PNG) 
+ ![Source](/docs/graphics/CCadddatasource.PNG) 
 
 - under tab 'Tag' of the newly created PLC, choose 'Add tag'
 
 
-![Source](/docs/graphics/Ccaddtag.PNG)
+ ![Source](/docs/graphics/Ccaddtag.PNG)
 
   
 - configure a tag as needed and save
 
-![Tags](/docs/graphics/Countertag.PNG)
+ ![Tags](/docs/graphics/Countertag.PNG)
 
 - Add these two tags that mentioned bellow and select the newly created Datasource 'CJ2H'
 
   - Data_INT
   - Data_BOOL
 
+- For writing the tag values onto the MQTT databus you need to ctivate and confirm the 'Publish on the databus' option for each tag. And click Deploy
 
+ ![Deploydatabus](/docs/graphics/Deploydatabus.PNG)
+
+- back on the overview page 'Available connectors', the status of the Fins TCP Connector should be shown as **connected**
+
+ ![IIHoverview](/docs/graphics/IIHoverview.PNG)
+
+Now data can be transferred via the Fins TCP connection. Please find more information in the  [Usage](/docs/Usage.md) documentation.
 
