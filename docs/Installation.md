@@ -28,7 +28,7 @@ The FINS IP Connector app must be available in your IEM catalog. Proceed the fol
 - click 'Install Now'
 - click 'Install' to allow the installation
 
-![app](/docs/graphics/EIP_App.png)
+![app](/docs/graphics/FinsTCPcatalog.PNG)
 
 ## Configure Databus
 
@@ -47,7 +47,7 @@ Therefore follow these steps:
 - create the topic `ie/#`and a dedicated user with username and password ('edge'/'edge'), set permissions to 'Publish and Subscribe'
 - deploy the configuration and wait for the job to be finished successfully
 
-![databus](/docs/graphics/Databus.PNG)
+![databus](/docs/graphics/Databusconfig.PNG)
 
 
 ## Configure Fins TCP via Common Configurator
@@ -62,19 +62,19 @@ With the Common Configurator, you can configure several connectors and publish t
 - in the Common Configurator settings under the tab 'Data Subscriber settings' enter the databus user name and password ('edge'/'edge')
 - Save the settings
 
- ![IIH_Settings](/docs/graphics/Ccdatabus.PNG)
+ ![IIH_Settings](/docs/graphics/Databusconfigcc.PNG)
 
 As soon as the Fins TCP Connector is installed and started on the same IED as the Common Configurator, the connector is visible within the configurator. In this example we want to configure an FINS/TCP connection to a omron CJ2H PLC. To configure the Fins TCP Connector, proceed as following:
 
 - go to the tab 'Get data' and select tab 'Connector Configuration'
 - select the Fins TCP Connector
 
-  ![Cchome](/docs/graphics/Cchome.PNG) 
+  ![Cchome](/docs/graphics/Connectoroverview.PNG) 
 
 - switch to tab 'Tags'
 - choose 'Add data source'
   
- ![Ccdatasources](/docs/graphics/Ccdatasources.PNG)
+ ![Ccdatasources](/docs/graphics/ConnectorAdd.PNG)
 
 - configure the PLC accordingly and save
 
