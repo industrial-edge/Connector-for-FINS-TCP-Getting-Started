@@ -19,9 +19,9 @@ To print out the Fins TCP Connector metadata, follow these steps:
 - create a debug node and connecto to the mqtt in node
 - deploy the flow and watch the debug window
 
-![metadata_flow](/docs/graphics/Metadata_Flow.png)
+![metadata_flow](/docs/graphics/Metaflowtopic.png)
 
-![metadataflowcreator](/docs/graphics/metadataflowcreator.PNG)
+![metadataflowcreator](/docs/graphics/debugmetadatamessage.png)
 
 Now you can see the configured datapoint according to the Fins TCP settings:
 
@@ -40,7 +40,12 @@ To print out the transfered Fins TCP Connector data, follow these steps:
 - deploy the flow
 - as soon as the value for a configured tag changes, you can see it in the debug window
 
-![read_data_flow](/docs/graphics/Read_Data_Flow.png)
+![read_data_flow](/docs/graphics/Readtopicflowcreator.png)
+
+Since the read payload only contains the tag ID and not the tag name, you need to assign the tag ID according to the metadata. Here the parameter ***Data_INT*** (tag ID **1**) is incremented automatically by the PLC, so we can read each single value:
+
+
+![read_data_flow](/docs/graphics/debugreadmessage.png)
 
 ## Use IIH Essentials
 
@@ -52,22 +57,20 @@ To activate the data transfer from the Fins TCP Connector, proceed as following:
 - open the app IIH Essentials
 - select the settings button and enter the user name and the password for the Databus user 'edge' and 'edge'
 
-![DatabusEIP](/docs/graphics/DatabusEIP.PNG)
+![DatabusEIP](/docs/graphics/iihessentialsdatabus.png)
 
 - go to tab 'Connectors' and select 'Fins TCP Connector'
-  
-![EIPIIH](/docs/graphics/EIPIIH.PNG)
-
 - activate the adapter and save
 
-![Activateadapter](/docs/graphics/Activateadapter.PNG)
+![Activateadapter](/docs/graphics/Ihessentialsconnectorconfig.png)
 
-- go to tab 'Assets & Connectivity' and add the variables, that were configured within the Fins TCP Connector
+- go to tab 'Manage data' and add the asset 'Fins'
+  
+![Activateadapter](/docs/graphics/AddassetFinstcp.png)
 
-![Assetsandstructure](/docs/graphics/Assetsandstructure.PNG)
+- Add the Attributes that were configured within the MELSEC Connector
 
-![IIHesentialsoverview](/docs/graphics/IIHesentialsoverview.PNG)
-
+![Activateadapter](/docs/graphics/addedvalue.png)
 
 - data is now collected by the IIH Essentials and can be used by further apps
 
