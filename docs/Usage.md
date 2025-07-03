@@ -62,7 +62,7 @@ To activate the data transfer from the Fins TCP Connector, proceed as following:
 - go to tab 'Connectors' and select 'Fins TCP Connector'
 - activate the adapter and save
 
-![Activateadapter](/docs/graphics/Ihessentialsconnectorconfig.png)
+![Activateadapter](/docs/graphics/IIhessentialsconnectorconfig.png)
 
 - go to tab 'Manage data' and add the asset 'Fins'
   
