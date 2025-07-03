@@ -78,12 +78,12 @@ As soon as the Fins TCP Connector is installed and started on the same IED as th
 
 - configure the PLC accordingly and save
 
- ![Source](/docs/graphics/CCadddatasource.PNG) 
+ ![Source](/docs/graphics/PLCconfigcommonconfigurator.png) 
 
 - under tab 'Tag' of the newly created PLC, choose 'Add tag'
 
 
- ![Source](/docs/graphics/Ccaddtag.PNG)
+ ![Source](/docs/graphics/TAGADDED.png)
 
   
 - configure a tag as needed and save
