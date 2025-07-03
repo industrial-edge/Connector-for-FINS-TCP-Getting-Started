@@ -97,11 +97,11 @@ As soon as the Fins TCP Connector is installed and started on the same IED as th
 
 - For writing the tag values onto the MQTT databus you need to activate and confirm the 'Publish on the databus' option for each tag. And click Deploy
 
- ![Deploydatabus](/docs/graphics/Deploydatabus.PNG)
+ ![Deploydatabus](/docs/graphics/Deploypage.png)
 
 - back on the overview page 'Available connectors', the status of the Fins TCP Connector should be shown as **connected**
 
- ![IIHoverview](/docs/graphics/IIHoverview.PNG)
+ ![IIHoverview](/docs/graphics/Commonconfiguratorhomepage.png)
 
 Now data can be transferred via the Fins TCP connection. Please find more information in the  [Usage](/docs/Usage.md) documentation.
 
