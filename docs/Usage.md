@@ -3,7 +3,6 @@
 - [Usage](#usage)
   - [Read metadata](#read-metadata)
   - [Read data](#read-data)
-  - [Write data](#write-data)
   - [Use IIH Essentials](#use-IIH-Essentials)
  
 Via the Flow Creator, we can write and read the Fins TCP data.
@@ -42,23 +41,6 @@ To print out the transfered Fins TCP Connector data, follow these steps:
 - as soon as the value for a configured tag changes, you can see it in the debug window
 
 ![read_data_flow](/docs/graphics/Read_Data_Flow.png)
-
-
-## Write data
-
-To write some data on the Fins TCP tag, you must fetch the tag ID from metadata payload based on the tag name. Here we want to write to the parameter ***Var_REAL*** (tag ID **3**). Please follow these steps:
-
-- create an inject node with this JSON payload: `{ "vals": [ { "id": "3", "val": "111" } ] }`
-- create a mqtt out node
-- set the server to 'ie-databus' with port 1883 and corresponding user name/password ('edge'/'edge')
-- set the topic to `ie/d/j/simatic/v1/finstcp1/dp/w`
-- connect the inject node to the mqtt out node
-- deploy the flow
-- click the inject button, to write the value
-
-![writedata](/docs/graphics/writedata.PNG)
-
-![payload](/docs/graphics/Payloadmsg.png)
 
 ## Use IIH Essentials
 
