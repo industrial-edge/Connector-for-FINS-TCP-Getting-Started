@@ -83,19 +83,19 @@ As soon as the Fins TCP Connector is installed and started on the same IED as th
 - under tab 'Tag' of the newly created PLC, choose 'Add tag'
 
 
- ![Source](/docs/graphics/TAGADDED.png)
+ ![Source](/docs/graphics/Addtag.png)
 
   
 - configure a tag as needed and save
 
- ![Tags](/docs/graphics/Countertag.PNG)
+ ![Tags](/docs/graphics/TAGADDED.png)
 
 - Add these two tags that mentioned bellow and select the newly created Datasource 'CJ2H'
 
   - Data_INT
   - Data_BOOL
 
-- For writing the tag values onto the MQTT databus you need to ctivate and confirm the 'Publish on the databus' option for each tag. And click Deploy
+- For writing the tag values onto the MQTT databus you need to activate and confirm the 'Publish on the databus' option for each tag. And click Deploy
 
  ![Deploydatabus](/docs/graphics/Deploydatabus.PNG)
 
