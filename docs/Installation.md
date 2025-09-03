@@ -15,7 +15,7 @@ Make sure the following apps are installed and running on the Industrial Edge De
 - Common Configurator
 - IIH Registry Service
 
-IIH Registry Service is app is not needed if your device has IED-OS V3.0 or IEVD V1.22
+IIH Registry Service app is not needed if your device has IED-OS V3.0 or IEVD V1.22
   
 
 ## Install Fins TCP Connector
