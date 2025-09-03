@@ -66,6 +66,7 @@ Here we configure a connection to a OMRON CJ2H PLC using the FINS TCP Connector.
 - PLC: Omron CJ2H
 - CX Programmer
 
+IIH Registry service app is not needed if your device has IED-OS 3.0 or IEVD 1.22.
 ### PLC project
 
 The used PLC project *Test.ACD* can be found in the [src folder](/src/).
