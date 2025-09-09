@@ -83,7 +83,10 @@ As soon as the Fins TCP Connector is installed and started on the same IED as th
  ![Ccdatasources](/docs/graphics/ConnectorAdd.PNG)
 
 - configure the PLC accordingly and save
-
+  
+  ****FINS Source node**** - This is the last octet of your IP address. For example, if your bind address is '192.168.1.10', the source node would be '10'.
+  ****FINS Destination node**** - The node number assigned to your FINS device.
+  
  ![Source](/docs/graphics/PLCconfigcommonconfigurator.png) 
 
 - under tab 'Tag' of the newly created PLC, choose 'Add tag'
