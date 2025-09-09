@@ -68,7 +68,7 @@ To activate the data transfer from the Fins TCP Connector, proceed as following:
   
 ![Activateadapter](/docs/graphics/AddassetFinstcp.png)
 
-- Add the Attributes that were configured within the MELSEC Connector
+- Add the Attributes that were configured within the FINS TCP Connector
 
 ![Activateadapter](/docs/graphics/addedvalue.png)
 
