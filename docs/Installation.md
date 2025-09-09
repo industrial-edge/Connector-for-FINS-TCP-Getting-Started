@@ -100,7 +100,7 @@ As soon as the Fins TCP Connector is installed and started on the same IED as th
 
  ![Tags](/docs/graphics/TAGADDED.png)
 
-- Add these two tags that mentioned bellow and select the newly created Datasource 'CJ2H'
+- Add these two tags that mentioned bellow and select the newly created Datasource 'Test'
 
   - Data_INT
   - Data_BOOL
