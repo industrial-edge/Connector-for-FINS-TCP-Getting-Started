@@ -41,6 +41,10 @@ You need to create a user and one or more topics in the Databus configuration, w
 - ***ie/m/j/simatic/v1/finstcp1/dp*** for Fins TCP metadata
 - ***ie/d/j/simatic/v1/finstcp1/dp/#*** for Fins TCP data
 
+You can apply wild card character # to match characters within a topic. All the topics under selected wildcard entry will be listed for monitoring. For example, ie/# searches for all topics starting with ie. In topic ie/Tag/+/Tag1, topics starting with ie/Tag will be displayed. Once the topics with wild card entries are monitored, the configurator displays the results of traffic data with respective indicators.
+
+NOTICE
+
 Therefore follow these steps:
 
 - open the Industrial Edge Management (IEM)
