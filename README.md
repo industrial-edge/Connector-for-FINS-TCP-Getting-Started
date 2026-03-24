@@ -44,7 +44,6 @@ Here we configure a connection to a OMRON CJ2H PLC using the FINS TCP Connector.
 - IED: Installed system app Databus
 - IED: Installed app Fins TCP Connector
 - IED: Installed app Common Configurator
-- IED: Installed app Registry Service
 - IED: Installed app Common Import Converter
 - IED: Installed app IIH Semantics
 - IED: Installed app Flow Creator
@@ -59,14 +58,12 @@ Here we configure a connection to a OMRON CJ2H PLC using the FINS TCP Connector.
 - Industrial Edge Device (OS) V2.3.0-13
   - Databus V3.0.1
   - Common Configurator V2.0.1
-  - Registry Service V1.11.0-2
   - FINS TCP Connector V1.0.0-0
   - Flow Creator V1.17.1-1
   - IIH Essentials V2.0.1
 - PLC: Omron CJ2H
 - CX Programmer
 
-IIH Registry service app is not needed if your device has IED-OS 3.0 or IEVD 1.22.
 ### PLC project
 
 The used PLC project *Test.ACD* can be found in the [src folder](/src/).
