@@ -33,7 +33,7 @@ The FINS TCP Connector is an application that runs on the individual IED. Connec
 Here we configure a connection to a OMRON CJ2H PLC using the FINS TCP Connector. The data is published on the Databus. By using the application Flow Creator, we fetch the metadata of the FINS TCP Connector, write some data on the configured tags and read out the new data.
 
 
-![Overview](/docs/graphics/ArchitecturFinsTCP.png)
+![Overview](/docs/graphics/FinsTCPnewarchi.png)
 
 ## Requirements
 
