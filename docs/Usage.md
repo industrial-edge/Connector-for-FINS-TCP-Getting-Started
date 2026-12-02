@@ -71,7 +71,7 @@ To activate the data transfer from the Fins TCP Connector, proceed as following:
 - You have to click on "Select sll" and then "Create"
 - Add the Attributes that were configured within the FINS TCP Connector
 
-![Finstcp.png](/docs/graphics/Finstcp.png.png)
+![Finstcp.png](/docs/graphics/Finstcp.png)
 
 - data is now collected by the IIH Essentials and can be used by further apps
 
